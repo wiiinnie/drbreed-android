@@ -6,9 +6,9 @@ Zuchtbuch, Growtagebuch und KI-Assistent für Hobbyzüchter. Testversion für An
 
 ## Installieren
 
-1. Auf dem Handy die Datei `DrBreed-1.0.apk` unter „Assets“ herunterladen und antippen.
+1. Auf dem Handy die neueste Datei `DrBreed-….apk` unter „Assets“ herunterladen und antippen.
 2. Android fragt einmal, ob der Browser unbekannte Apps installieren darf. Erlauben und weiter.
-3. Neue Versionen genauso darüber installieren, die Daten bleiben erhalten.
+3. Neue Versionen genauso darüber installieren, die Daten bleiben erhalten. Die alte App nicht vorher deinstallieren, sonst sind die Daten weg.
 
 ## Gut zu wissen
 
